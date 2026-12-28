@@ -17,7 +17,15 @@ export default typographyComponents;
 
 export { RenderError } from './errors';
 export { Pipeline } from './pipeline';
-export { EmailRenderer, renderTag, headerRenderer, footerRenderer, contentBlockRenderer, twoColumnRenderer, heroRenderer } from './tags/render';
+export {
+  EmailRenderer,
+  renderTag,
+  headerRenderer,
+  footerRenderer,
+  contentBlockRenderer,
+  twoColumnRenderer,
+  heroRenderer,
+} from './tags/render';
 export type {
   TextAlign,
   BaseTag,
@@ -71,3 +79,6 @@ export type {
 
 export { createComponents } from './components/factory';
 export type { Layouts } from './components/factory';
+
+export * as defaultLayouts from './components/layouts/default';
+export * as minimalLayouts from './components/layouts/minimal';

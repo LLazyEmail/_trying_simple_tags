@@ -1,5 +1,3 @@
-import stringifyAttributes from 'stringify-attributes';
-
 /**
  * Email-client compatibility inline style fragment.
  * Used across multiple components for consistent rendering in Outlook, Windows Phone, and iOS Mail.
