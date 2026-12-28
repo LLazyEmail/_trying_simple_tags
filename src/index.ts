@@ -17,6 +17,8 @@ export default typographyComponents;
 
 export { RenderError } from './errors';
 export { Pipeline } from './pipeline';
+export { composeEmail } from './compose';
+export type { ComposeSection } from './compose';
 export {
   EmailRenderer,
   renderTag,
