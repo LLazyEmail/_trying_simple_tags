@@ -34,11 +34,13 @@
     "lint:fix": "eslint src --fix",
     "format": "prettier --write src/",
     "format:check": "prettier --check src/",
+    "test:coverage": "vitest run --coverage",
     "verify": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.0.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "10.16.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-json": "^5.0.0",
