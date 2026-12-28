@@ -1,8 +1,4 @@
-import {
-  EMAIL_CLIENT_STYLES,
-  LINK_STYLE,
-  IMAGE_STYLE,
-} from '../src/helpers';
+import { EMAIL_CLIENT_STYLES, LINK_STYLE, IMAGE_STYLE } from '../src/helpers';
 
 describe('helpers', () => {
   describe('EMAIL_CLIENT_STYLES', () => {
