@@ -6,6 +6,58 @@ The **contract** lives in the Postmark repo. This package is the **implementatio
 
 Package: `@llazyemail/simple-tags` · Repo: [`LLazyEmail/_trying_simple_tags`](https://github.com/LLazyEmail/_trying_simple_tags) · Registry: GitHub Packages
 
+## Quick start
+
+Install from GitHub Packages (see Install below for the `.npmrc` snippet).
+
+```bash
+npm install @llazyemail/simple-tags
+```
+
+```ts
+import typography from '@llazyemail/simple-tags';
+
+const { titleComponent, paragraphComponent, buttonComponent, linkComponent } =
+  typography;
+
+const body = [
+  titleComponent({ content: 'Welcome' }),
+  paragraphComponent({
+    content: 'Thanks for signing up. You can start using the product right away.',
+  }),
+  buttonComponent({
+    content: 'Open dashboard',
+    href: 'https://example.com/app',
+  }),
+  paragraphComponent({
+    content: `Need help? ${linkComponent({
+      href: 'https://example.com/help',
+      content: 'Contact support',
+    })}.`,
+  }),
+].join('');
+
+const html = `<!DOCTYPE html>
+<html><body style="font-family:system-ui,sans-serif;max-width:600px;margin:40px auto">
+${body}
+</body></html>`;
+```
+
+For structured sections (hero, two-column, header, footer) use the tag renderer:
+
+```ts
+import { EmailRenderer } from '@llazyemail/simple-tags';
+
+const renderer = new EmailRenderer();
+const html = renderer.renderAll([
+  { kind: 'hero', title: 'Weekly update', subtitle: 'Three things you should know' },
+  { kind: 'content', content: '<p>Short paragraph here.</p>' },
+  { kind: 'footer', text: 'Unsubscribe anytime.' },
+]);
+```
+
+Runnable scripts live in `examples/` (run after `npm run build`).
+
 ## What it does
 
 Each public component is a pure function:
