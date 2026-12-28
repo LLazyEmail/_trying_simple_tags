@@ -19,9 +19,13 @@ describe('default seam matches public components', () => {
     expect(themed.link({ href: 'https://x.com', content: 'go' })).toBe(
       link({ href: 'https://x.com', content: 'go' }),
     );
-    expect(themed.list({ content: '<li>a</li>' })).toBe(list({ content: '<li>a</li>' }));
+    expect(themed.list({ content: '<li>a</li>' })).toBe(
+      list({ content: '<li>a</li>' }),
+    );
     expect(themed.listItem({ content: 'a' })).toBe(listItem({ content: 'a' }));
-    expect(themed.paragraph({ content: 'p' })).toBe(paragraph({ content: 'p' }));
+    expect(themed.paragraph({ content: 'p' })).toBe(
+      paragraph({ content: 'p' }),
+    );
     expect(themed.strong({ content: 'b' })).toBe(strong({ content: 'b' }));
     expect(themed.heading({ content: 'h' })).toBe(heading({ content: 'h' }));
     expect(themed.title({ content: 't' })).toBe(title({ content: 't' }));

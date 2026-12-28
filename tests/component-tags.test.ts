@@ -8,10 +8,16 @@ describe('component tags', () => {
     expect(typography.paragraphComponent({ content: 'p' })).toContain('<div');
     expect(typography.strongComponent({ content: 'b' })).toContain('<strong');
     expect(typography.italicComponent({ content: 'i' })).toContain('<i>');
-    expect(typography.listComponent({ content: '<li>a</li>' })).toContain('<ul');
+    expect(typography.listComponent({ content: '<li>a</li>' })).toContain(
+      '<ul',
+    );
     expect(typography.listItemComponent({ content: 'a' })).toContain('<li');
-    expect(typography.linkComponent({ href: 'https://x.com', content: 'go' })).toContain('<a');
-    expect(typography.buttonComponent({ href: 'https://x.com', content: 'go' })).toContain('<a');
+    expect(
+      typography.linkComponent({ href: 'https://x.com', content: 'go' }),
+    ).toContain('<a');
+    expect(
+      typography.buttonComponent({ href: 'https://x.com', content: 'go' }),
+    ).toContain('<a');
     expect(typography.subtitleComponent({ content: 's' })).toContain('<p');
   });
 });

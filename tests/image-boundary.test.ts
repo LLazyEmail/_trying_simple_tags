@@ -10,7 +10,11 @@ describe('image boundary', () => {
   });
 
   test('a linked image wraps that image in an anchor', () => {
-    const html = imageLinked({ src: 'img.png', altText: 'alt', href: 'https://x.com' });
+    const html = imageLinked({
+      src: 'img.png',
+      altText: 'alt',
+      href: 'https://x.com',
+    });
     expect(html).toContain('<img');
     expect(html).toContain('<a');
     expect(html).toContain('href="https://x.com"');

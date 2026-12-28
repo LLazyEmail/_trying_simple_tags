@@ -7,7 +7,10 @@ describe('Pipeline', () => {
   });
 
   test('runs steps in order', () => {
-    const pipeline = new Pipeline([(value) => value.trim(), (value) => value.toUpperCase()]);
+    const pipeline = new Pipeline([
+      (value) => value.trim(),
+      (value) => value.toUpperCase(),
+    ]);
     expect(pipeline.run('  hi  ')).toBe('HI');
   });
 });
