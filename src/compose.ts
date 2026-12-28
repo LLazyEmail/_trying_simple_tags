@@ -20,7 +20,9 @@ export function composeEmail(sections: ComposeSection[]): string {
   for (const section of sections) {
     switch (section.type) {
       case 'title':
-        parts.push(typography.titleComponent({ content: section.content ?? '' }));
+        parts.push(
+          typography.titleComponent({ content: section.content ?? '' }),
+        );
         break;
       case 'paragraph':
         parts.push(
