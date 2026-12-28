@@ -78,7 +78,12 @@ describe('linkComponent', () => {
     test('works with complex URLs containing query strings', () => {
       const url = 'https://example.com/path?ref=newsletter&id=123';
       const result = linkComponent({ href: url, content: 'article' });
-      expect(result).toContain(`href="${url}"`);
+      // The default link layout escapes href attributes (see tests/link-escape.test.ts).
+      expect(result).toContain(
+        'href="https://example.com/path?ref=newsletter' +
+          '\u0026amp;' +
+          'id=123"',
+      );
     });
   });
 });
