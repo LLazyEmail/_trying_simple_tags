@@ -33,7 +33,8 @@
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
     "format": "prettier --write src tests docs README.md CHANGELOG.md",
-    "format:check": "prettier --check src tests docs README.md CHANGELOG.md"
+    "format:check": "prettier --check src tests docs README.md CHANGELOG.md",
+    "verify": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -56,14 +57,14 @@
     "publishDir": "dist"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
   },
   "optionalDependencies": {
     "fsevents": "*"
   },
   "dependencies": {
     "@llazyemail/component-types": "0.1.1",
-    "lit-typography": "^0.1.0",
     "stringify-attributes": "^5.0.0"
   },
   "repository": {
@@ -80,5 +81,9 @@
     "typography",
     "newsletter",
     "postmark"
-  ]
+  ],
+  "homepage": "https://github.com/LLazyEmail/_trying_simple_tags#readme",
+  "bugs": {
+    "url": "https://github.com/LLazyEmail/_trying_simple_tags/issues"
+  }
 }
